@@ -1,4 +1,0 @@
-npm i bcryptjs jsonwebtoken cookie-parser
-    bcryptjs - hashing
-    jsonwebtoken - JWT token
-    cookie-parser - to set token into cookie
