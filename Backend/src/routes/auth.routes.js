@@ -32,7 +32,7 @@ authRouter.get("/logout", authController.logoutUserController);
  */
 authRouter.get(
   "/get-me",
-  authController.authUser,
+  authMiddleware.authUser,
   authController.getMeController,
 );
 
